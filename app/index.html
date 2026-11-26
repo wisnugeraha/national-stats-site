@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="NusaData — angka-angka pokok Indonesia: penduduk, ekonomi, ketenagakerjaan, harga, dan provinsi. Disusun dari publikasi Badan Pusat Statistik.">
+<title>NusaData · Statistik Indonesia</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">◆</span>
+      <span class="brand-name">NusaData</span>
+      <span class="brand-sub">Statistik Indonesia</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mainNav">☰ Menu</button>
+    <nav class="mainnav" id="mainNav" aria-label="Navigasi utama">
+      <a href="#/" data-route="">Beranda</a>
+      <a href="#/population" data-route="population">Penduduk</a>
+      <a href="#/economy" data-route="economy">Ekonomi</a>
+      <a href="#/employment" data-route="employment">Ketenagakerjaan</a>
+      <a href="#/prices" data-route="prices">Harga &amp; Inflasi</a>
+      <a href="#/regions" data-route="regions">Provinsi</a>
+      <a href="#/about" data-route="about">Tentang</a>
+    </nav>
+    <form class="searchbox" id="searchForm" role="search">
+      <label class="visually-hidden" for="searchInput">Cari indikator</label>
+      <input id="searchInput" type="search" placeholder="Cari indikator… mis. inflasi" autocomplete="off">
+      <button type="submit">Cari</button>
+    </form>
+  </div>
+  <div class="search-results wrap" id="searchResults" hidden></div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="footer">
+  <div class="wrap">
+    <p><strong>NusaData</strong> — situs statistik Indonesia yang disusun independen dari publikasi resmi Badan Pusat Statistik (BPS). Bukan situs resmi BPS dan tidak berafiliasi dengannya.</p>
+    <p>Setiap angka di situs ini mencantumkan sumber dan tahunnya. Data terakhir diperbarui dari rilis BPS tahun 2024. <a href="#/about">Baca metodologi →</a></p>
+  </div>
+</footer>
+</body>
+</html>
